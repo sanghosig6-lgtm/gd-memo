@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": { "android": "2.2091" },
+  "id": "memouser.editor-memo",
+  "name": "Editor Memo",
+  "version": "v1.0.0",
+  "developer": "memouser",
+  "description": "In-editor memos for level creators"
+}
